@@ -1,6 +1,7 @@
 import { useState } from "react";
 import NavbarTemp from "./components/NavbarTemp";
 import Projects from "./components/Projects";
+import Contact from "./components/Contact";
 
 function App() {
   const [isDark, setIsDark] = useState(false);
@@ -221,6 +222,7 @@ function App() {
     </section>
 
     <Projects isDark={isDark} />
+    <Contact isDark={isDark} />
 
     </main>
     )
