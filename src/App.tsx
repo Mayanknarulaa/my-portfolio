@@ -133,6 +133,91 @@ function App() {
     </div>
     </div>
     </section>
+    <section id="skills"
+    className={`border-t px-6 py-24 md:py-32 ${
+    isDark
+      ? "border-white/10 bg-slate-900 text-white"
+      : "border-blue-200 bg-blue-100 text-slate-900"
+    }`}>
+    <div className="mx-auto max-w-6xl">
+
+    <p className="mb-5 font-mono text-sm tracking-widest text-blue-500">
+      02 / WHAT I WORK WITH
+    </p>
+
+    <h2 className="text-4xl font-bold tracking-tight md:text-6xl">
+      My Skills & <span className="text-blue-500">Technologies.</span>
+    </h2>
+
+    <p className={`mt-5 max-w-xl ${
+      isDark ? "text-slate-400" : "text-slate-600"
+    }`}>
+      The tools and technologies I use to build modern digital experiences.
+    </p>
+
+    <div className="mt-12 grid gap-5 sm:grid-cols-2">
+
+      {/* Frontend */}
+      <div className="rounded-2xl border border-blue-500/20 bg-blue-500/5 p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-500/50">
+        <h3 className="text-xl font-semibold">01. Frontend Development</h3>
+        <div className="mt-5 flex flex-wrap gap-2">
+          {["HTML", "CSS", "JavaScript", "React", "TypeScript", "Tailwind CSS"].map((skill) => (
+            <span key={skill} className={`rounded-full border px-4 py-2 text-sm ${
+              isDark
+                ? "border-white/10 bg-white/5 text-slate-300"
+                : "border-blue-200 bg-white text-slate-700"
+            }`}>
+              {skill}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* Backend */}
+      <div className="rounded-2xl border border-blue-500/20 bg-blue-500/5 p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-500/50">
+        <h3 className="text-xl font-semibold">02. Backend Development</h3>
+        <div className="mt-5 flex flex-wrap gap-2">
+          {["Node.js", "Express.js", "REST APIs"].map((skill) => (
+            <span key={skill} className={`rounded-full border px-4 py-2 text-sm ${
+              isDark ? "border-white/10 bg-white/5 text-slate-300" : "border-blue-200 bg-white text-slate-700"
+            }`}>
+              {skill}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* CMS */}
+      <div className="rounded-2xl border border-blue-500/20 bg-blue-500/5 p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-500/50">
+        <h3 className="text-xl font-semibold">03. CMS & Platforms</h3>
+        <div className="mt-5 flex flex-wrap gap-2">
+          {["WordPress", "Wix"].map((skill) => (
+            <span key={skill} className={`rounded-full border px-4 py-2 text-sm ${
+              isDark ? "border-white/10 bg-white/5 text-slate-300" : "border-blue-200 bg-white text-slate-700"
+            }`}>
+              {skill}
+            </span>
+          ))}
+        </div>
+      </div>
+
+      {/* Design & Tools */}
+      <div className="rounded-2xl border border-blue-500/20 bg-blue-500/5 p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-500/50">
+        <h3 className="text-xl font-semibold">04. Design & Tools</h3>
+        <div className="mt-5 flex flex-wrap gap-2">
+          {["Figma", "Git", "GitHub"].map((skill) => (
+            <span key={skill} className={`rounded-full border px-4 py-2 text-sm ${
+              isDark ? "border-white/10 bg-white/5 text-slate-300" : "border-blue-200 bg-white text-slate-700"
+            }`}>
+              {skill}
+            </span>
+          ))}
+        </div>
+      </div>
+
+    </div>
+  </div>
+    </section>
 
     </main>
     )
