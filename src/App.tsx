@@ -159,7 +159,6 @@ function App() {
 
     <div className="mt-12 grid gap-5 sm:grid-cols-2">
 
-      {/* Frontend */}
       <div className="rounded-2xl border border-blue-500/20 bg-blue-500/5 p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-500/50">
         <h3 className="text-xl font-semibold">01. Frontend Development</h3>
         <div className="mt-5 flex flex-wrap gap-2">
@@ -175,7 +174,6 @@ function App() {
         </div>
       </div>
 
-      {/* Backend */}
       <div className="rounded-2xl border border-blue-500/20 bg-blue-500/5 p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-500/50">
         <h3 className="text-xl font-semibold">02. Backend Development</h3>
         <div className="mt-5 flex flex-wrap gap-2">
@@ -189,7 +187,6 @@ function App() {
         </div>
       </div>
 
-      {/* CMS */}
       <div className="rounded-2xl border border-blue-500/20 bg-blue-500/5 p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-500/50">
         <h3 className="text-xl font-semibold">03. CMS & Platforms</h3>
         <div className="mt-5 flex flex-wrap gap-2">
@@ -203,7 +200,6 @@ function App() {
         </div>
       </div>
 
-      {/* Design & Tools */}
       <div className="rounded-2xl border border-blue-500/20 bg-blue-500/5 p-7 transition duration-300 hover:-translate-y-1 hover:border-blue-500/50">
         <h3 className="text-xl font-semibold">04. Design & Tools</h3>
         <div className="mt-5 flex flex-wrap gap-2">
